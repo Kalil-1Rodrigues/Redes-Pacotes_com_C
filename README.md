@@ -1,4 +1,4 @@
-# "Laboratório de C Baixo Nível e Segurança Ofensiva"
+# Laboratório de C Baixo Nível e Segurança Ofensiva
 
 > *"You don't learn C because it's convenient. You learn C because it's the language the machine actually speaks."*
 
