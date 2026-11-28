@@ -1,12 +1,13 @@
-# 🛡️ C Low-Level & Offensive Security Lab
+# "C Low-Level & Offensive Security Lab"
 
 > *"You don't learn C because it's convenient. You learn C because it's the language the machine actually speaks."*
 
-Este repositório documenta minha jornada prática de aprendizado em **Linguagem C**, **Programação de Sistemas** e **Segurança Ofensiva**. O objetivo deste laboratório é sair da camada de abstração de linguagens de alto nível e entender como o sistema operacional, a rede e a memória funcionam por baixo dos panos — desmistificando ferramentas como **Nmap**, **Netcat** e **Volatility**.
+Este repositório documenta minha prática de aprendizado em **Linguagem C**, **Programação de Sistemas** e **Segurança Ofensiva**. O objetivo deste laboratório é sair da camada de abstração de linguagens de alto nível e entender como o sistema operacional, a rede e a memória funcionam por baixo dos panos — desmistificando ferramentas como **Nmap**, **Netcat** e **Volatility**.
 
+(Algumas partes do "README" foi gerado por IA, como RoadMap de Projeto, estrutura de pastas que eu espero que fique e o "COMO EXECUTAR").
 ---
 
-## 🗺️ Roadmap de Projetos
+## Roadmap de Projeto
 
 O desenvolvimento está dividido em três etapas práticas e progressivas:
 
@@ -24,7 +25,7 @@ O desenvolvimento está dividido em três etapas práticas e progressivas:
 
 ---
 
-## 📂 Estrutura do Repositório
+## Estrutura do Repositório (que eu espero que fique)
 
 ```text
 c-offensive-security-lab/
@@ -53,7 +54,7 @@ c-offensive-security-lab/
 
 ---
 
-## ⚙️ Como Compilar e Executar
+##  Como Compilar e Executar (ABSTRATO!)
 
 Os códigos são desenvolvidos prioritariamente para ambiente **Linux** utilizando o compilador **GCC**.
 
@@ -71,18 +72,18 @@ gcc -fno-stack-protector -z execstack -no-pie -o vuln 03-buffer-overflow-lab/src
 
 ---
 
-## 📚 Referências de Estudo
+##  Referências de Estudo
 
 - **Livros:**
-  - *Hacking: The Art of Exploitation* — Jon Erickson
-  - *The C Programming Language (K&R)* — Brian Kernighan & Dennis Ritchie
+  - *Ainda nenhum
+  - 
 - **Canais & Materiais:**
   - Jacob Sorber (Systems Programming & Sockets in C)
   - Papo Binário / Fernando Mercês (Engenharia Reversa e C)
-  - LiveOverflow (Binary Exploitation)
+  - Fabio Akita 
 
 ---
 
-## ⚠️ Aviso Legal (Disclaimer)
+##  Aviso Legal (Disclaimer)
 
 Todo o conteúdo, código-fonte e anotações presentes neste repositório têm **finalidade exclusivamente educacional e de pesquisa em segurança defensiva/ofensiva**. Os testes de exploração de memória são realizados estritamente em binários próprios e ambientes virtuais isolados.
